@@ -29,7 +29,7 @@ module Revision
           # Fix bug caused by custom Liquid tag name change post_url_with_hover_card -> vbook_post
           # ---
           # Liquid Exception: Liquid syntax error (line 20): Tag '{% <del>post_url_with_hover_card</del> <strong>vbook_post</strong> their mind wanders | 2021-02-01-think-invisibly %}'
-          # was not properly terminated with regexp: /\%\}/ in /Users/juan/personal/github/vbook/_posts/2024-08-30-good-shower.md
+          # was not properly terminated with regexp: /\%\}/ in /Users/juan/personal/github/vbk/_posts/2024-08-30-good-shower.md
           .gsub('{+vbook_post+}', 'vbook_post')
           .gsub('[-post_url_with_hover_card-]', '')
           # Fix bug

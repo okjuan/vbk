@@ -12,7 +12,7 @@ I would love to see David Lynch interpret this novel in film.
 It has so many classic Lynchian ingredients: incest, apparitions,
 
 The Thalidomide Kid: a dwarfish projection of Alicia's psyche that rambles with the incompetent grasp of language that McCarthy often attributed to the human subsconscious.
-TODO: link to https://okjuan.me/vbook/interpret-your-dreams ?
+TODO: link to https://okjuan.me/vbk/interpret-your-dreams ?
 -- which, I realize now, parallels the wretched inheritance of the main protagonists, whose mother and father helped engineer the unholy devastation of Hiroshima and Nagasaki --
 
 ---

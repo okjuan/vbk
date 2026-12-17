@@ -40,7 +40,7 @@
           <p class="post-tag">
             {%- for tag in post.tags -%}
               {% capture tag_name %}{{ tag }}{% endcapture %}
-              <a class="post-tag-link" href="/vbook/tags/{{ tag_name }}">#{{ tag_name }}</a>
+              <a class="post-tag-link" href="/vbk/tags/{{ tag_name }}">#{{ tag_name }}</a>
             {%- endfor -%}
           </p>
           {%- if site.show_excerpts -%}

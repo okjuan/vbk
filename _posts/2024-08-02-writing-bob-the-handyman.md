@@ -1,5 +1,5 @@
 ---
-modified_date: 2024-08-03
+modified_date: 2026-12-16
 layout: post
 title: "writing <i>bob the handyman</i>"
 permalink: /writing-bob
@@ -11,7 +11,7 @@ I had this encounter in October of 2022, almost two years ago.
 Immediately after Bob left my apartment, I snatched a pen and notebook to take down as much as I could remember verbatim before it slipped out of my mind.
 I had no particular vision for what I would write, but I was sure Bob's personality was worth capturing.
 
-At the time I'd already spent over a year reading pieces of [New Journalism](https://okjuan.me/vbook/tags/new-journalism/) and I imagined I could take inspiration from pieces like Lillian Ross's portrait of Hemingway, an infamous [magazine article](https://www.newyorker.com/magazine/1950/05/13/how-do-you-like-it-now-gentlemen) that was later printed on its own [as a book](https://www.goodreads.com/book/show/42685.Portrait_of_Hemingway).
+At the time I'd already spent over a year reading pieces of [New Journalism](https://okjuan.me/vbk/tags/new-journalism/) and I imagined I could take inspiration from pieces like Lillian Ross's portrait of Hemingway, an infamous [magazine article](https://www.newyorker.com/magazine/1950/05/13/how-do-you-like-it-now-gentlemen) that was later printed on its own [as a book](https://www.goodreads.com/book/show/42685.Portrait_of_Hemingway).
 Tom Wolfe, delighted, called it an evisceration.
 But Ross had no such intention.
 And Hemingway, apparently, loved it.
