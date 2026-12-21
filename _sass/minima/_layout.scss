@@ -435,6 +435,50 @@ em, i {
 }
 
 
+
+/**
+ * Tables
+ */
+$table-border-radius: 10px;
+
+// Round the theme's tables. border-radius has no effect on collapsed borders,
+// so separate them and draw each inner grid line once (right and bottom of each cell).
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: $table-border-radius;
+
+  th, td {
+    border: 0 solid $table-border-color;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+
+    &:last-child {
+      border-right-width: 0;
+    }
+  }
+
+  th {
+    border-color: $table-header-border;
+  }
+
+  > :last-child > tr:last-child > * {
+    border-bottom-width: 0;
+  }
+
+  // Clip the header and zebra-stripe backgrounds to the rounded corners
+  > :first-child > tr:first-child {
+    > :first-child { border-top-left-radius: $table-border-radius - 1px; }
+    > :last-child { border-top-right-radius: $table-border-radius - 1px; }
+  }
+
+  > :last-child > tr:last-child {
+    > :first-child { border-bottom-left-radius: $table-border-radius - 1px; }
+    > :last-child { border-bottom-right-radius: $table-border-radius - 1px; }
+  }
+}
+
+
 .social-media-list {
   display: table;
   margin: 0 auto;
