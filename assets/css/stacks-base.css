@@ -38,8 +38,9 @@
 }
 
 .modal-content {
-    /* Use transparent background to inherit page background */
-    background-color: inherit;
+    /* Same variable the theme uses for the page background, so the modal
+       follows OS light/dark mode switches without a reload. */
+    background-color: var(--solarized-mono3);
     margin: 10% auto;
     border-radius: 10px;
     max-width: 600px;
