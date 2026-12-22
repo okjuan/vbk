@@ -1,3 +1,22 @@
+/*
+    Stack colors follow the OS light/dark theme. A selected (hovered or
+    focused) stack gains contrast against the page background: it gets
+    darker in light mode and lighter in dark mode.
+*/
+:root {
+    --stack-shadow-color: rgb(145, 160, 161);               /* solarized base0 */
+    --stack-selected-color: #073642;                        /* solarized base02 */
+    --stack-selected-shadow-color: rgba(88, 110, 117, 0.8); /* solarized base01 */
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* solarized base0, brightened 1.5x */
+        --stack-selected-color: rgb(218, 240, 242);
+        --stack-selected-shadow-color: rgba(218, 240, 242, 0.8);
+    }
+}
+
 #stacks-container {
     display: flex;
     flex-flow: row wrap;
@@ -7,9 +26,15 @@
 }
 
 /*
-    .stack and .stack:hover rules are defined in separate modules
+    .stack layout and .stack:hover motion are defined in separate modules
     e.g. text-stacks.css, book-stacks.css
 */
+
+.stack:hover,
+.stack:focus {
+    color: var(--stack-selected-color);
+    --stack-shadow-color: var(--stack-selected-shadow-color);
+}
 
 .stack-description {
     margin: auto;
@@ -95,11 +120,6 @@
     /* Float the image to the left so text wraps around it */
     float: left;
     margin: 0 20px 10px 0; /* Right and bottom margin for text padding */
-}
-
-/* Accessibility focus styles */
-.stack:focus {
-    filter: brightness(1.5);
 }
 
 /* Center modal title horizontally */
