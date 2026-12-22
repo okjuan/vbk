@@ -1,7 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
     const stacks = document.querySelectorAll('.stack');
     const modal = document.getElementById('stack-modal');
-    const modalContent = document.querySelector('.modal-content');
     const modalTitle = document.getElementById('modal-title');
     const entriesContainer = document.getElementById('entries-container');
 
@@ -48,15 +47,6 @@ document.addEventListener('DOMContentLoaded', function() {
         for (const entry of entries) {
             preloadImage(entry.image_url);
         }
-    }
-
-    // Get the background color of the document body
-    const bodyStyles = window.getComputedStyle(document.body);
-    const bodyBgColor = bodyStyles.backgroundColor;
-
-    // Apply the background color to the modal content
-    if (bodyBgColor && bodyBgColor !== 'rgba(0, 0, 0, 0)' && bodyBgColor !== 'transparent') {
-        modalContent.style.backgroundColor = bodyBgColor;
     }
 
     // Function to show modal with animation
