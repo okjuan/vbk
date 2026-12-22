@@ -568,8 +568,8 @@ table {
   background-color: $background-color;
   border: 1px solid $border-color-01;
   border-radius: 10px;
-  left: 5px; // hovercardBufferPx in post.js
-  top: 5px; // hovercardBufferPx in post.js
+  left: 5px;
+  top: 5px;
   padding: 1em;
   overflow: hidden;
   overflow-y: auto;
@@ -583,7 +583,8 @@ table {
 }
 
 .hover-card-container {
-  position: relative;
+  z-index: 1;
+  position: fixed;
   display: inline-block;
 }
 
