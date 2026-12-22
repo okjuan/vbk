@@ -23,7 +23,9 @@ module Jekyll
     end
 
     def preserveParagraphs(post)
-        doc = Nokogiri::HTML::DocumentFragment.parse(post.output)
+        # post.output is a full page, so parse it as a document: parsing it as a fragment drops
+        # <!DOCTYPE>, <html> and <head>, which moves <head> tags (e.g. the favicon) into <body>.
+        doc = Nokogiri::HTML::Document.parse(post.output, nil, 'UTF-8')
 
         # Select all p elements and all p elements that have a div.paragraph ancestor
         all_p_elements = doc.css('p')
@@ -37,8 +39,9 @@ module Jekyll
             p.replace("<div class='paragraph'>#{p.to_html}</div>")
         end
 
-        # Convert the modified document back into a string
-        post.output = doc.to_html
+        # Only replace <body>, leaving the rest of the page as Jekyll rendered it.
+        # Serializing the whole document would make libxml2 inject a redundant Content-Type <meta>.
+        post.output = post.output.sub(%r{<body.*</body>}m) { doc.at('body').to_html }
     end
 
     def insertHoverCards(post, site)
