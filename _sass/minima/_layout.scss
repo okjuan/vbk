@@ -646,6 +646,10 @@ table {
 }
 
 .revision-insertion {
-  background-color: darkgreen;
+  background-color: #c9e6b9;
   text-decoration: none;
+
+  @media (prefers-color-scheme: dark) {
+    background-color: darkgreen;
+  }
 }
