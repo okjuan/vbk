@@ -1,6 +1,10 @@
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('post-order-controls');
     form.addEventListener('change', reorderPosts);
+    // WebKit stops matching :focus-visible once arrow keys move focus between
+    // radios, so track keyboard use to keep the focus ring visible there.
+    form.addEventListener('keydown', () => form.classList.add('using-keyboard'));
+    form.addEventListener('pointerdown', () => form.classList.remove('using-keyboard'));
 
     function reorderPosts() {
         const selectedOption = document.querySelector('#post-order-controls input[name="option"]:checked').value;
