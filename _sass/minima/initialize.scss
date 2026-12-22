@@ -24,6 +24,9 @@ $on-large:         $on-laptop !default;
 
 $min-width-for-unpacked-nav-bar: 775px;
 
+// How far outside an element its keyboard focus ring may be drawn
+$focus-ring-room: 6px;
+
 // Use media queries like this:
 // @include media-query($on-palm) {
 //   .wrapper {
@@ -41,6 +44,14 @@ $min-width-for-unpacked-nav-bar: 775px;
 
 @mixin relative-font-size($ratio) {
   font-size: #{$ratio}rem;
+}
+
+// For elements that clip their overflow: extends the clip box to the left so
+// focus rings of links at the start of a line aren't cut off. The negative
+// margin cancels the padding, so the content doesn't move.
+@mixin focus-ring-room-left {
+  padding-left: $focus-ring-room;
+  margin-left: -$focus-ring-room;
 }
 
 // Import pre-styling-overrides hook and style-partials.
